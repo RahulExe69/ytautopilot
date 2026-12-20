@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at_utc": "2026-12-20T12:44:13.573559+00:00",
+  "updated_at_utc": "2026-12-20T18:15:10.314473+00:00",
   "data_ready": true,
   "public_videos_measured": 17,
   "baseline_performance_score": 2.736329,
@@ -22,7 +22,7 @@
     "close-range skills": {
       "samples": 7,
       "avg_performance_score": 2.758929,
-      "avg_views_per_hour": 0.006543,
+      "avg_views_per_hour": 0.006514,
       "avg_engagement_rate": 0.017857
     },
     "other": {
@@ -40,7 +40,7 @@
     "weapon tests": {
       "samples": 3,
       "avg_performance_score": 3.654867,
-      "avg_views_per_hour": 0.033067,
+      "avg_views_per_hour": 0.033,
       "avg_engagement_rate": 0.0
     },
     "characters and abilities": {
@@ -58,7 +58,7 @@
     "ranked mistakes and clutches": {
       "samples": 1,
       "avg_performance_score": 4.4886,
-      "avg_views_per_hour": 0.054,
+      "avg_views_per_hour": 0.0538,
       "avg_engagement_rate": 0.0
     }
   },
@@ -66,19 +66,19 @@
     "statement": {
       "samples": 7,
       "avg_performance_score": 2.795571,
-      "avg_views_per_hour": 0.006757,
+      "avg_views_per_hour": 0.006729,
       "avg_engagement_rate": 0.017857
     },
     "question": {
       "samples": 9,
       "avg_performance_score": 2.495556,
-      "avg_views_per_hour": 0.014556,
+      "avg_views_per_hour": 0.014533,
       "avg_engagement_rate": 0.0
     },
     "warning": {
       "samples": 1,
       "avg_performance_score": 4.4886,
-      "avg_views_per_hour": 0.054,
+      "avg_views_per_hour": 0.0538,
       "avg_engagement_rate": 0.0
     }
   },
@@ -99,19 +99,19 @@
     "medium": {
       "samples": 9,
       "avg_performance_score": 2.380011,
-      "avg_views_per_hour": 0.0041,
+      "avg_views_per_hour": 0.004089,
       "avg_engagement_rate": 0.013889
     },
     "long": {
       "samples": 6,
       "avg_performance_score": 2.994967,
-      "avg_views_per_hour": 0.022283,
+      "avg_views_per_hour": 0.022233,
       "avg_engagement_rate": 0.0
     },
     "short": {
       "samples": 2,
       "avg_performance_score": 3.56385,
-      "avg_views_per_hour": 0.03085,
+      "avg_views_per_hour": 0.03075,
       "avg_engagement_rate": 0.0
     }
   },
