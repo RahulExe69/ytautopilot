@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at_utc": "2026-12-24T14:12:17.211157+00:00",
+  "updated_at_utc": "2026-12-24T19:54:21.439066+00:00",
   "data_ready": true,
   "public_videos_measured": 17,
   "baseline_performance_score": 2.736329,
@@ -22,7 +22,7 @@
     "close-range skills": {
       "samples": 7,
       "avg_performance_score": 2.758929,
-      "avg_views_per_hour": 0.0062,
+      "avg_views_per_hour": 0.006186,
       "avg_engagement_rate": 0.017857
     },
     "other": {
@@ -40,7 +40,7 @@
     "weapon tests": {
       "samples": 3,
       "avg_performance_score": 3.654867,
-      "avg_views_per_hour": 0.031333,
+      "avg_views_per_hour": 0.031233,
       "avg_engagement_rate": 0.0
     },
     "characters and abilities": {
@@ -58,7 +58,7 @@
     "ranked mistakes and clutches": {
       "samples": 1,
       "avg_performance_score": 4.4886,
-      "avg_views_per_hour": 0.0509,
+      "avg_views_per_hour": 0.0508,
       "avg_engagement_rate": 0.0
     }
   },
@@ -66,19 +66,19 @@
     "statement": {
       "samples": 7,
       "avg_performance_score": 2.795571,
-      "avg_views_per_hour": 0.006414,
+      "avg_views_per_hour": 0.0064,
       "avg_engagement_rate": 0.017857
     },
     "question": {
       "samples": 9,
       "avg_performance_score": 2.495556,
-      "avg_views_per_hour": 0.013767,
+      "avg_views_per_hour": 0.013733,
       "avg_engagement_rate": 0.0
     },
     "warning": {
       "samples": 1,
       "avg_performance_score": 4.4886,
-      "avg_views_per_hour": 0.0509,
+      "avg_views_per_hour": 0.0508,
       "avg_engagement_rate": 0.0
     }
   },
@@ -105,13 +105,13 @@
     "long": {
       "samples": 6,
       "avg_performance_score": 2.994967,
-      "avg_views_per_hour": 0.021117,
+      "avg_views_per_hour": 0.02105,
       "avg_engagement_rate": 0.0
     },
     "short": {
       "samples": 2,
       "avg_performance_score": 3.56385,
-      "avg_views_per_hour": 0.0291,
+      "avg_views_per_hour": 0.02905,
       "avg_engagement_rate": 0.0
     }
   },
